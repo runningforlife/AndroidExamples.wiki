@@ -5,3 +5,5 @@ Welcome to the AndroidExamples wiki!
 1. Animation
 
 2. Grid View
+
+3. Progress bar
